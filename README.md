@@ -1,0 +1,1 @@
+Print VEVENT blocks from an iCalendar file when their DTSTART value is on or after the requested date. Output is plain text.
