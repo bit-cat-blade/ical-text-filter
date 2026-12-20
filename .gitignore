@@ -1,0 +1,5 @@
+# ical-text-filter (bit-cat-blade) local ignores
+Thumbs.db
+.idea/
+.obsidian/workspace.json
+.DS_Store
